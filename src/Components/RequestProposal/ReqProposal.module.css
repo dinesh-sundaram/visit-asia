@@ -1,0 +1,123 @@
+.proposal_wrapper {
+	margin-top: 160px;
+	padding: 0 !important;
+}
+
+.caption {
+	margin-top: 160px;
+	align-items: left;
+	display: flex;
+	flex-direction: column;
+}
+.caption h1 {
+	font-size: 45px;
+	line-height: 45px;
+	padding-bottom: 25px;
+	color: #30aedb;
+}
+
+.caption p {
+	font-size: 20px;
+	line-height: 20px;
+	padding-bottom: 25px;
+	color: #30aedb;
+}
+
+.proposal {
+	height: 700px;
+	width: 100%;
+	border-radius: 25px;
+	display: flex;
+}
+
+.proposal > div {
+	width: 50%;
+}
+
+.proposal h1 {
+	margin-top: 75px;
+	font-size: 50px;
+	line-height: 80px;
+	color: #349beb;
+}
+
+.proposal form > div {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.proposal form input,
+textarea {
+	margin-bottom: 10px;
+	width: 300px;
+	padding: 10px;
+	border: 2px solid #ccc;
+	border-radius: 8px;
+	font-size: 16px;
+	color: #0380fc;
+}
+
+.proposal form button {
+	margin-top: 15px;
+	width: 250px;
+}
+
+.phone_container :global(.react-tel-input) {
+}
+
+.phone_container :global(.form-control) {
+	width: 285px;
+	height: 42px;
+	margin: 15px;
+	font-size: 16px;
+	text-align: left;
+	color: #0380fc;
+	padding-top: 5px;
+	padding-left: 35px;
+	border: 2px solid #ccc;
+	border-radius: 10px;
+}
+
+.phone_container :global(.flag-dropdown) {
+	padding-left: 5px;
+	border: 2px solid #ccc;
+	border-radius: 7px;
+}
+
+.imageContainer {
+	height: 480px;
+	width: 100%;
+	background: url(./../../assets/landscape-Panorama-02.jpg);
+	background-position: top;
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding: 20px;
+	border-radius: 18px;
+	z-index: 1;
+	position: relative;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.imageContainer h1 {
+	font-size: 85px;
+	line-height: 85px;
+	margin-bottom: 50px;
+	color: #fff;
+}
+
+.imageContainer h2 {
+	font-size: 48px;
+	line-height: 60px;
+	color: #fff;
+}
+
+.imageContainer h3 {
+	font-size: 25px;
+	line-height: 30px;
+	color: #fff;
+}

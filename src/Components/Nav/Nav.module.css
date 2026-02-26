@@ -1,0 +1,257 @@
+.Nav_wrapper {
+	width: 90%;
+	height: 80px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 0.5%;
+	border: 2px solid #704949;
+	border-radius: 12px;
+	position: fixed;
+	top: 50px;
+	left: 5%;
+	box-shadow: 0 8 24px rgba(0, 0, 0, 0.08);
+	z-index: 999;
+	background-color: #fff;
+}
+
+/* ************Logo***************************** */
+
+/* Ensure the logo container stays left */
+.Nav_wrapper .logo {
+	padding-left: 10px;
+	display: flex;
+	align-items: center;
+}
+
+/* Style the image itself */
+.logo_img {
+	height: 70px; /* Adjust this based on your preference; navbar is 80px */
+	width: auto; /* Maintains aspect ratio */
+	display: block;
+	transition: transform 0.3s ease;
+}
+
+/* Optional: Slight pop effect on hover */
+.logo_img:hover {
+	transform: scale(1.1);
+}
+
+/* Text styling (re-using your original logic) */
+.logo_text {
+	font-size: 28px;
+	color: #1e1e1e;
+	font-weight: 800;
+}
+
+.logo_text span {
+	color: rgb(231, 76, 60);
+	font-size: 35px;
+}
+
+/* ***********end logo ************  */
+/* .Nav_wrapper .logo a {
+	font-size: 28px;
+	color: #1e1e1e;
+	font-weight: 800;
+}
+ */
+
+.Nav_wrapper .logo a {
+	font-size: 28px;
+	color: #1e1e1e;
+	font-weight: 800;
+	display: flex;
+	align-items: center;
+	gap: 12px; /* Space between the logo image and the text */
+	text-decoration: none;
+}
+
+.Nav_wrapper .logo a span {
+	color: rgb(231, 76, 60);
+	font-size: 35px;
+}
+
+.Nav_wrapper ul li {
+	display: inline-block;
+	margin: 0 25px;
+}
+
+.Nav_wrapper ul li a {
+	font-weight: 500;
+	color: #1e1e1e;
+	transition: 0.5s;
+}
+
+.Nav_wrapper ul li a:hover {
+	color: rgb(231, 76, 60);
+}
+/* ##################################################*/
+/* **********Container for the dropdown************* */
+.dropdown {
+	position: relative;
+	padding-bottom: 3px;
+}
+
+/* Submenu Styling */
+.dropdown_menu {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	background-color: #fff;
+	min-width: 290px;
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+	padding: 10px 0 !important;
+	display: none; /* Hidden by default */
+	z-index: 1000;
+}
+
+/* Ensure submenu items stack vertically */
+.dropdown_menu li {
+	display: block !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+.dropdown_menu li a {
+	padding: 10px 20px;
+	display: block;
+	font-size: 14px;
+}
+
+.dropdown > a {
+	text-decoration: none;
+	padding-bottom: 3px;
+	border-bottom: 2px solid transparent;
+}
+
+.dropdown > a:hover {
+	border-bottom: 2px solid rgb(231, 76, 60);
+}
+/* Show submenu on hover */
+.dropdown:hover .dropdown_menu {
+	display: block;
+}
+
+.nav_btns {
+	display: flex;
+	gap: 25px;
+	align-items: center;
+}
+
+.nav_btns .search_wrapper {
+	width: 200px;
+	height: 38px;
+	display: flex;
+	position: relative;
+}
+
+.nav_btns .search_wrapper input {
+	width: 100%;
+	height: 100%;
+	border-radius: 8px;
+	border: none;
+	outline: none;
+	background-color: rgba(0, 0, 0, 0.05);
+	padding: 0 30px;
+}
+
+.nav_btns .search_wrapper i {
+	position: absolute;
+	left: 8px;
+	top: 10px;
+	cursor: pointer;
+}
+
+.nav_btns .CallBtn {
+	width: 200px;
+	display: flex;
+	gap: 12px;
+}
+.nav_btns .CallBtn i {
+	font-size: 25px;
+	color: rgb(231, 76, 60);
+}
+
+.nav_btns .CallBtn p {
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.nav_btns .CallBtn p small {
+	font-weight: 300;
+	font-size: 13px;
+	display: block;
+}
+
+#bars {
+	padding: 15px;
+	font-size: 18px;
+	color: #1e1e1e;
+	background-color: rgb(231, 76, 60);
+	cursor: pointer;
+	transition: 0.6s;
+	display: none;
+}
+
+#bars:hover {
+	background-color: #1e1e1e;
+	color: #fff;
+}
+
+@media screen and (max-width: 1500px) {
+	#bars {
+		display: block;
+	}
+
+	.Nav_wrapper ul {
+		position: absolute;
+		top: 125%;
+		left: 0;
+		background-color: #fff;
+		transition: 1.2s;
+
+		width: 0%;
+		border-color: #1e1e1e;
+		border-style: solid;
+		border-width: 0px;
+		overflow: hidden;
+
+		border-radius: 12px;
+	}
+
+	.Nav_wrapper ul li {
+		display: block;
+		margin: 15px 0;
+		padding: 8px 0;
+		padding-left: 8% !important;
+	}
+
+	.Nav_wrapper .activeMenu {
+		border-width: 1px;
+		width: 100%;
+	}
+
+	.dropdown_menu {
+		position: static;
+		box-shadow: none;
+		padding-left: 20px !important;
+		display: block; /* Keep visible in mobile menu or toggle with JS */
+	}
+
+	.logo_img {
+		height: 40px; /* Smaller logo for mobile screens */
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.nav_btns .CallBtn {
+		display: none;
+	}
+}
+@media screen and (max-width: 580px) {
+	.nav_btns .search_wrapper {
+		display: none;
+	}
+}
